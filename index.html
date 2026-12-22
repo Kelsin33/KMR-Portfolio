@@ -1,1033 +1,616 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kellee Massey-Ruhlman — Partnership, Client & Process Operations Manager</title>
+<meta charset="utf-8">
+<title>Kellee Massey-Ruhlman</title>
+<meta name="claude:search" content="Portfolio website for Kellee Massey-Ruhlman combining a partner onboarding case study from the Center for Tech and Civic Life with creative technology projects including The Field Guide to the Black Experience, Zuckerbot, Kindred and Chatter. About page with experience and skills, and a contact form.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kellee Massey-Ruhlman works in partnerships and program operations, teaches, and makes creative technology projects.">
+<meta property="og:title" content="Kellee Massey-Ruhlman">
+<meta property="og:description" content="Portfolio of Kellee Massey-Ruhlman.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap">
 <style>
-  :root{
-    --paper: #FAFAF8;
-    --paper-dim: #F2F3EF;
-    --ink: #14171C;
-    --ink-soft: #52584F;
-    --line: #DFE2DA;
-    --accent: #1F6F5C;
-    --accent-ink: #12463A;
-    --accent-soft: #E7F0EC;
-    --muted: #8A8F86;
-    --amber: #A8763B;
-    --font-display: 'Space Grotesk', sans-serif;
-    --font-body: 'Inter', sans-serif;
-    --font-mono: 'IBM Plex Mono', monospace;
-    --max: 1080px;
-
-    /* fixed tokens for the contact band — stays dark in both themes */
-    --contact-bg: #14171C;
-    --contact-ink: #F4F5F1;
-    --contact-muted: #C7CBC3;
-    --contact-line: #2A2F28;
-    --contact-line-soft: #3A3F38;
-    --contact-accent: #8FD9C2;
-    --contact-foot: #7C8177;
-  }
-
-  html[data-theme="dark"]{
-    --paper: #14171C;
-    --paper-dim: #1B1F1A;
-    --ink: #F4F5F1;
-    --ink-soft: #B7BBB1;
-    --line: #2B2F28;
-    --accent: #4FBE9E;
-    --accent-ink: #8FD9C2;
-    --accent-soft: rgba(79, 190, 158, 0.14);
-    --muted: #767B70;
-    --amber: #D2A06B;
-  }
-
-  *{ box-sizing: border-box; }
-  html{ scroll-behavior: smooth; }
-  @media (prefers-reduced-motion: reduce){
-    html{ scroll-behavior: auto; }
-    *{ animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
-  }
-
-  body, .site-nav, .hero, section, .featured-role, .note-card, .skill-card,
-  .stat, .log-row, .tool-tag, .case-toggle, .case-study{
-    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-  }
-
-  body{
-    margin:0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: var(--font-body);
-    font-size: 16px;
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  ::selection{ background: var(--accent); color: var(--paper); }
-
-  a{ color: inherit; }
-
-  :focus-visible{
-    outline: 2px solid var(--accent);
-    outline-offset: 3px;
-  }
-
-  .wrap{
-    max-width: var(--max);
-    margin: 0 auto;
-    padding: 0 28px;
-  }
-
-  .eyebrow{
-    font-family: var(--font-mono);
-    font-size: 12.5px;
-    letter-spacing: 0.11em;
-    text-transform: uppercase;
-    color: var(--accent-ink);
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .eyebrow::before{
-    content: '';
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--accent);
-    display: inline-block;
-  }
-
-  h1, h2, h3{
-    font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: -0.01em;
-    margin: 0;
-    color: var(--ink);
-  }
-
-  p{ margin: 0; }
-
-  /* ---------- NAV ---------- */
-  .site-nav{
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    background: rgba(250, 250, 248, 0.88);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--line);
-  }
-  .site-nav .wrap{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 64px;
-  }
-  .mark{
-    font-family: var(--font-mono);
-    font-weight: 500;
-    font-size: 15px;
-    letter-spacing: 0.04em;
-    display: flex;
-    align-items: baseline;
-    gap: 6px;
-    text-decoration: none;
-  }
-  .mark span{ color: var(--accent); }
-
-  .nav-links{
-    display: flex;
-    gap: 30px;
-    list-style: none;
-    margin: 0; padding: 0;
-    font-size: 14.5px;
-  }
-  .nav-links a{
-    text-decoration: none;
-    color: var(--ink-soft);
-    position: relative;
-    padding: 4px 0;
-  }
-  .nav-links a:hover{ color: var(--ink); }
-  .nav-links a::after{
-    content:'';
-    position:absolute; left:0; right:0; bottom:-2px;
-    height: 1.5px; background: var(--accent);
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.2s ease;
-  }
-  .nav-links a:hover::after{ transform: scaleX(1); }
-
-  .nav-toggle{
-    display: none;
-    background: none;
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    padding: 8px 10px;
-    cursor: pointer;
-  }
-  .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after{
-    content:'';
-    display:block;
-    width: 18px; height: 1.5px;
-    background: var(--ink);
-    position: relative;
-  }
-  .nav-toggle span::before{ position:absolute; top:-6px; }
-  .nav-toggle span::after{ position:absolute; top:6px; }
-
-  .nav-right{
-    display: flex;
-    align-items: center;
-    gap: 18px;
-  }
-
-  .theme-toggle{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px; height: 36px;
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    background: none;
-    cursor: pointer;
-    color: var(--ink-soft);
-    flex-shrink: 0;
-  }
-  .theme-toggle:hover{ border-color: var(--accent); color: var(--accent-ink); }
-  .theme-toggle svg{ width: 16px; height: 16px; }
-  .theme-toggle .icon-moon{ display: none; }
-  html[data-theme="dark"] .theme-toggle .icon-sun{ display: none; }
-  html[data-theme="dark"] .theme-toggle .icon-moon{ display: block; }
-
-  /* ---------- HERO ---------- */
-  .hero{
-    padding: 96px 0 64px;
-    border-bottom: 1px solid var(--line);
-  }
-  .hero .eyebrow{ margin-bottom: 22px; }
-
-  .hero-byline{
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-bottom: 22px;
-  }
-  .hero-byline .eyebrow{ margin-bottom: 0; }
-  .headshot{
-    width: 52px;
-    height: 52px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 1px solid var(--line);
-    flex-shrink: 0;
-  }
-  .hero h1{
-    font-size: clamp(2.1rem, 4.6vw, 3.4rem);
-    line-height: 1.08;
-    max-width: 15ch;
-  }
-  .hero .lede{
-    margin-top: 26px;
-    max-width: 56ch;
-    font-size: 17px;
-    color: var(--ink-soft);
-  }
-
-  .stat-row{
-    margin-top: 44px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    border-top: 1px solid var(--line);
-    border-left: 1px solid var(--line);
-  }
-  .stat{
-    border-right: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    padding: 18px 16px;
-  }
-  .stat .num{
-    font-family: var(--font-mono);
-    font-size: clamp(1.3rem, 2.4vw, 1.7rem);
-    color: var(--accent-ink);
-    display:block;
-  }
-  .stat .label{
-    font-size: 12.5px;
-    color: var(--muted);
-    margin-top: 4px;
-    display:block;
-  }
-
-  .hero-cta{
-    margin-top: 40px;
-    display: flex;
-    gap: 14px;
-    flex-wrap: wrap;
-  }
-  .btn{
-    font-family: var(--font-body);
-    font-size: 14.5px;
-    font-weight: 500;
-    padding: 12px 20px;
-    border-radius: 8px;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    border: 1px solid transparent;
-    cursor: pointer;
-    transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
-  }
-  .btn-primary{ background: var(--ink); color: var(--paper); }
-  .btn-primary:hover{ background: var(--accent-ink); transform: translateY(-1px); }
-  .btn-ghost{ border-color: var(--line); color: var(--ink); }
-  .btn-ghost:hover{ border-color: var(--ink); }
-
-  /* ---------- SECTION HEADER ---------- */
-  section{ padding: 84px 0; border-bottom: 1px solid var(--line); }
-  .sec-head{ max-width: 62ch; margin-bottom: 52px; }
-  .sec-head h2{ font-size: clamp(1.5rem, 2.8vw, 2rem); margin-top: 14px; }
-  .sec-head p{ margin-top: 14px; color: var(--ink-soft); }
-
-  .reveal{ opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
-  .reveal.is-visible{ opacity: 1; transform: none; }
-
-  /* ---------- PIPELINE (signature) ---------- */
-  .pipeline{ background: var(--paper-dim); }
-  .rail{
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 0;
-    position: relative;
-    margin-top: 12px;
-  }
-  .rail::before{
-    content:'';
-    position:absolute;
-    top: 9px; left: 4.5%; right: 4.5%;
-    height: 1.5px;
-    background: repeating-linear-gradient(to right, var(--muted) 0 6px, transparent 6px 12px);
-  }
-  .node{ position: relative; padding-right: 18px; }
-  .node .dot{
-    width: 18px; height: 18px; border-radius: 50%;
-    background: var(--paper-dim);
-    border: 2px solid var(--muted);
-    position: relative; z-index: 2;
-  }
-  .node.is-live .dot{ border-color: var(--accent); background: var(--accent); }
-  .node .tag{
-    display:inline-block;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    color: var(--accent-ink);
-    background: var(--accent-soft);
-    padding: 2px 7px;
-    border-radius: 4px;
-    margin-top: 12px;
-  }
-  .node h3{
-    font-size: 15.5px;
-    margin-top: 12px;
-    font-weight: 600;
-  }
-  .node p{
-    font-size: 13.5px;
-    color: var(--ink-soft);
-    margin-top: 8px;
-  }
-
-  .pipeline-notes{
-    margin-top: 56px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-  }
-  .note-card{
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 24px;
-  }
-  .note-card .eyebrow{ font-size: 11.5px; margin-bottom: 10px; }
-  .note-card p{ color: var(--ink-soft); font-size: 14.5px; }
-
-  .case-toggle-row{ margin-top: 44px; display: flex; justify-content: center; }
-  .case-toggle{
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    font-family: var(--font-mono);
-    font-size: 13px;
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    padding: 11px 20px;
-    cursor: pointer;
-    color: var(--ink);
-  }
-  .case-toggle:hover{ border-color: var(--accent); color: var(--accent-ink); }
-  .case-toggle svg{ transition: transform 0.2s ease; flex-shrink: 0; }
-  .case-toggle[aria-expanded="true"] svg{ transform: rotate(180deg); }
-
-  .case-study{
-    margin-top: 48px;
-    padding-top: 44px;
-    border-top: 1px solid var(--line);
-  }
-  .case-diagram{ margin-bottom: 48px; display: flex; justify-content: center; }
-  .duration-chart{ width: 100%; max-width: 560px; height: auto; display: block; }
-  .chart-label{ font-family: var(--font-mono); font-size: 12px; fill: var(--muted); }
-  .chart-value{ font-family: var(--font-mono); font-size: 12px; fill: var(--ink-soft); }
-  .bar-before{ fill: var(--muted); }
-  .bar-after{ fill: var(--accent); }
-
-  .case-grid{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 34px 44px;
-  }
-  .case-num{
-    display: block;
-    font-family: var(--font-mono);
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--accent-ink);
-    margin-bottom: 11px;
-  }
-  .case-block p{ font-size: 14.5px; color: var(--ink-soft); }
-
-  /* ---------- EXPERIENCE ---------- */
-  .featured-role{
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 32px;
-    margin-bottom: 20px;
-    background: var(--paper);
-  }
-  .role-org-row{
-    display:flex; justify-content: space-between; align-items: flex-start;
-    flex-wrap: wrap; gap: 10px;
-    margin-bottom: 22px;
-    padding-bottom: 18px;
-    border-bottom: 1px solid var(--line);
-  }
-  .role-org-row h3{ font-size: 1.15rem; }
-  .role-org-row .org-meta{ font-size: 13.5px; color: var(--muted); margin-top: 4px; }
-  .featured-tag{
-    font-family: var(--font-mono);
-    font-size: 11px;
-    color: var(--accent-ink);
-    background: var(--accent-soft);
-    padding: 3px 8px;
-    border-radius: 4px;
-    white-space: nowrap;
-    height: fit-content;
-  }
-
-  .sub-role{ margin-bottom: 26px; }
-  .sub-role:last-child{ margin-bottom: 0; }
-  .sub-role-head{
-    display:flex; justify-content: space-between; align-items: baseline;
-    flex-wrap: wrap; gap: 8px;
-    margin-bottom: 12px;
-  }
-  .sub-role-head .title{ font-weight: 600; font-size: 15px; }
-  .sub-role-head .status{
-    font-family: var(--font-mono);
-    font-size: 11px;
-    color: var(--muted);
-  }
-  .sub-role-head .dates{ font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
-
-  ul.bullets{ margin: 0; padding-left: 18px; }
-  ul.bullets li{ font-size: 14.5px; color: var(--ink-soft); margin-bottom: 8px; }
-  ul.bullets li::marker{ color: var(--accent); }
-
-  .log{ margin-top: 8px; }
-  .log-row{
-    display: grid;
-    grid-template-columns: 220px 1fr 130px;
-    gap: 20px;
-    padding: 18px 4px;
-    border-bottom: 1px solid var(--line);
-    align-items: baseline;
-  }
-  .log-row:first-child{ border-top: 1px solid var(--line); }
-  .log-role{ font-weight: 600; font-size: 14.5px; }
-  .log-org{ font-size: 13px; color: var(--muted); margin-top: 2px; }
-  .log-desc{ font-size: 14px; color: var(--ink-soft); }
-  .log-dates{ font-family: var(--font-mono); font-size: 12px; color: var(--muted); text-align: right; }
-  .log-dates .status{ display:block; margin-top: 4px; color: var(--accent-ink); }
-
-  /* ---------- SKILLS ---------- */
-  .skill-grid{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1px;
-    background: var(--line);
-    border: 1px solid var(--line);
-  }
-  .skill-card{ background: var(--paper); padding: 26px; }
-  .skill-card .cat{
-    font-family: var(--font-mono);
-    font-size: 11.5px;
-    color: var(--accent-ink);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-  }
-  .skill-card ul{ margin: 14px 0 0; padding-left: 18px; }
-  .skill-card li{ font-size: 14px; color: var(--ink-soft); margin-bottom: 6px; }
-  .skill-card li::marker{ color: var(--muted); }
-
-  .tool-tags{
-    margin-top: 36px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .tool-tag{
-    font-family: var(--font-mono);
-    font-size: 12.5px;
-    padding: 6px 12px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    color: var(--ink-soft);
-  }
-
-  /* ---------- EDUCATION ---------- */
-  .edu-grid{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 48px;
-  }
-  .edu-grid h3{ font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-family: var(--font-mono); font-weight: 500; margin-bottom: 18px; }
-  .edu-item{ margin-bottom: 16px; }
-  .edu-item .deg{ font-weight: 600; font-size: 15px; }
-  .edu-item .school{ font-size: 13.5px; color: var(--ink-soft); margin-top: 2px; }
-  .cert-list{ list-style: none; margin: 0; padding: 0; }
-  .cert-list li{
-    font-size: 14.5px; color: var(--ink-soft);
-    padding: 10px 0; border-bottom: 1px solid var(--line);
-  }
-  .cert-list li:first-child{ padding-top: 0; }
-
-  /* ---------- CONTACT ---------- */
-  .contact{ border-bottom: none; background: var(--contact-bg); color: var(--contact-ink); }
-  .contact .eyebrow{ color: var(--contact-accent); }
-  .contact .eyebrow::before{ background: var(--contact-accent); }
-  .contact h2{ color: var(--contact-ink); font-size: clamp(1.7rem, 3.4vw, 2.4rem); margin-top: 16px; max-width: 18ch; }
-  .contact .lede{ color: var(--contact-muted); margin-top: 16px; max-width: 50ch; font-size: 16px; }
-
-  .contact-chips{
-    margin-top: 40px;
-    display: flex;
-    gap: 14px;
-    flex-wrap: wrap;
-  }
-  .chip{
-    font-family: var(--font-mono);
-    font-size: 14px;
-    padding: 12px 18px;
-    border: 1px solid var(--contact-line-soft);
-    border-radius: 8px;
-    text-decoration: none;
-    color: var(--contact-ink);
-    transition: border-color 0.15s ease, background 0.15s ease;
-  }
-  .chip:hover{ border-color: var(--contact-accent); background: rgba(143,217,194,0.08); }
-  .chip.static{ cursor: default; }
-  .chip.static:hover{ border-color: var(--contact-line-soft); background: none; }
-
-  .foot-line{
-    margin-top: 64px;
-    padding-top: 24px;
-    border-top: 1px solid var(--contact-line);
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-    font-size: 12.5px;
-    color: var(--contact-foot);
-    font-family: var(--font-mono);
-  }
-
-  /* ---------- RESPONSIVE ---------- */
-  @media (max-width: 760px){
-    .nav-links{
-      position: absolute;
-      top: 64px; left: 0; right: 0;
-      background: var(--paper);
-      border-bottom: 1px solid var(--line);
-      flex-direction: column;
-      gap: 0;
-      display: none;
-      padding: 8px 28px 20px;
-    }
-    .nav-links.open{ display: flex; }
-    .nav-links a{ padding: 12px 0; display:block; }
-    .nav-toggle{ display: block; }
-
-    .stat-row{ grid-template-columns: repeat(2, 1fr); }
-    .rail{ grid-template-columns: 1fr; gap: 28px; }
-    .rail::before{ display: none; }
-    .node{ padding-left: 22px; border-left: 1.5px dashed var(--muted); padding-bottom: 4px; }
-    .node .dot{ position: absolute; left: -9.5px; top: 0; }
-    .pipeline-notes{ grid-template-columns: 1fr; }
-    .case-grid{ grid-template-columns: 1fr; }
-    .skill-grid{ grid-template-columns: 1fr; }
-    .edu-grid{ grid-template-columns: 1fr; gap: 32px; }
-    .log-row{ grid-template-columns: 1fr; gap: 6px; }
-    .log-dates{ text-align: left; }
-    .role-org-row{ flex-direction: column; }
-  }
+:root{color-scheme:light;--bg:#fff;--ink:#2a2a2a;--soft:#5c5c5c;--night:#0b0d0e;--mesh:#8fdfe0;--green:#12463a;--mint:#9be3cc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Open Sans",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #0088cb;outline-offset:4px}
+h1,h2,h3{font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,50px);letter-spacing:.06em}
+h3{font-size:22px;font-weight:700}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.js [data-view]:not(.on){display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<nav class="site-nav">
-  <div class="wrap">
-    <a href="#top" class="mark">KELLEE<span>·</span>MR</a>
-    <div class="nav-right">
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#pipeline">Process</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.4 4.4l1.7 1.7M17.9 17.9l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.4 19.6l1.7-1.7M17.9 6.1l1.7-1.7"/></svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5Z"/></svg>
-      </button>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+<style>
+header{text-align:center;padding:38px 0 30px}
+header h1{font-size:clamp(25px,5.4vw,50px);letter-spacing:.16em;margin-right:-.16em}
+header h1 a{text-decoration:none}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 clamp(16px,3vw,34px);margin-top:10px}
+nav a{padding:10px 4px;text-decoration:none}
+body{min-height:100vh;display:flex;flex-direction:column}
+footer{margin-top:auto}
+@media(max-width:480px){nav{gap:0 10px;font-size:16px}nav a{padding:10px 2px}}
+nav a:hover,nav a[aria-current]{text-decoration:underline}
+</style>
+<header class="wrap">
+  <h1><a href="#work">Kellee Massey-Ruhlman</a></h1>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#blog">Blog</a><a href="#itp-blog">ITP Blog</a><a href="#contact">Contact</a></nav>
+</header>
+
+<style>
+.works{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:44px 28px;padding-bottom:80px}
+.works>*{text-decoration:none}
+.works .pic{overflow:hidden}
+.works img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.works a:hover img{transform:scale(1.02)}
+.works a:hover h3{text-decoration:underline}
+.works h3{margin-top:16px}
+.works p{margin:4px 0 0;color:var(--soft)}
+.works>h2{grid-column:1/-1;font-size:26px;margin-top:34px;margin-bottom:-18px}
+.works .intro{grid-column:1/-1;padding-top:26px}
+.say{font-size:clamp(26px,3.3vw,40px);font-weight:300;line-height:1.3;text-wrap:balance}
+.works .intro .say{margin:0 0 14px;color:var(--ink);font-size:clamp(30px,4.6vw,56px);line-height:1.18;max-width:17em}
+.works .intro p{max-width:60ch}
+.works .intro a{color:var(--ink)}
+.works .w0{grid-column:1/-1;background:var(--green);color:#fff;padding:clamp(26px,4.4vw,56px);display:grid;gap:clamp(34px,5vw,64px)}
+.works .w0 h3{margin:0;font-weight:300;font-size:clamp(27px,3.9vw,46px);max-width:15em}
+.works .w0 p{color:#d5e6e0;margin-top:14px}
+.line{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.line li{position:relative;padding:28px 14px 0 0;font-size:16px;line-height:1.4}
+.line li::before{content:"";position:absolute;top:0;left:0;width:14px;height:14px;border:2px solid var(--mint);border-radius:50%;background:var(--green);z-index:1}
+.line li:not(:last-child)::after{content:"";position:absolute;top:6px;left:14px;right:0;height:2px;background:#4f7f72}
+.line .live{font-weight:700;color:var(--mint)}
+.line .live::before{background:var(--mint)}
+@media(max-width:760px){.line{grid-template-columns:1fr}.line li{padding:0 0 22px 32px}.line li::before{top:4px}.line li:not(:last-child)::after{top:18px;bottom:-4px;left:6px;right:auto;width:2px;height:auto}.line li:last-child{padding-bottom:0}}
+.w1{grid-column:1/-1}.w1 .pic{aspect-ratio:2.1}.w1 img{object-position:50% 0}
+.w2{grid-column:span 8}.w3{grid-column:span 4}
+.w2 .pic,.w3 .pic{height:clamp(240px,36vw,440px)}
+.w3 .pic{border:1px solid #ddd}.w3 img{object-fit:contain;padding:14px}
+.more{grid-column:1/-1;margin-top:20px}
+.more ul{list-style:none;margin:16px 0 0;padding:0;border-bottom:1px solid #ddd}
+.more li a{display:block;padding:15px 0;border-top:1px solid #ddd;font-size:20px;text-decoration:none}
+.more li a:hover{text-decoration:underline}
+@media(max-width:640px){.w2,.w3{grid-column:1/-1}.w1 .pic{aspect-ratio:1.5}.w3 .pic{height:340px}}
+</style>
+<main>
+<section data-view id="work" class="wrap works" aria-label="Work">
+  <div class="intro">
+    <p class="say">I connect people with technology that works for them.</p>
+    <p>My work runs from data partnerships in civic tech to sound walks, web projects and teaching. I’m <a href="#contact">open to new opportunities</a> from April 2027.</p>
+  </div>
+  <h2>Partnerships and operations</h2>
+  <a class="w0" href="#partner-onboarding">
+    <div><h3>From signed contract to live data in under 48 hours</h3>
+    <p>How I rebuilt partner onboarding at the Center for Tech and Civic Life</p></div>
+    <ol class="line"><li>Selection &amp; Vetting</li><li>Contract Signed</li><li>Technical Onboarding</li><li class=live>Live Data Access</li><li>Renewal &amp; Growth</li></ol>
+  </a>
+  <h2>Creative technology</h2>
+  <a class="w1" href="#field-guide">
+    <div class="pic"><img src="field-guide.jpg" width="2000" height="1125" alt="Two women standing on a Harlem sidewalk beneath the sign for Mother African Methodist Episcopal Zion Church"></div>
+    <h3>The Field Guide to the Black Experience</h3>
+    <p>A sound walk through Harlem</p>
+  </a>
+  <a class="w2" href="#zuckerbot">
+    <div class="pic"><img src="zuckerbot.jpg" width="1600" height="843" alt="A glowing blue-green wireframe of a face on black"></div>
+    <h3>Zuckerbot</h3>
+    <p>An interactive Q+A with the Great &amp; Powerful Zuck</p>
+  </a>
+  <a class="w3" href="kindred.pdf" target="_blank" rel="noopener">
+    <div class="pic"><img src="kindred.jpg" width="1064" height="1226" alt="Two phones, one showing the opening screen of an app called Kindred"></div>
+    <h3>Kindred</h3>
+    <p>Project PDF</p>
+  </a>
+  <div class="more">
+    <h3>Earlier projects</h3>
+    <ul>
+      <li><a href="#whack-a-mole">Interactive Whack-A-Mole</a></li>
+      <li><a href="#chatter">Chatter</a></li>
+      <li><a href="#momotaro">Momotaro, The Peach-Boy</a></li>
+      <li><a href="#marshmallows">March of the Marshmallows</a></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.hero{width:100%;height:min(62vh,620px);min-height:260px;object-fit:cover;object-position:50% 0}
+.case{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:36px 72px;padding-block:52px 80px}
+.case h2{grid-column:1/-1}
+.case p{margin:0 0 1.2em;max-width:66ch}
+.case h3{margin:1.8em 0 .6em}
+.case h3:first-child{margin-top:0}
+.case ul{list-style:none;margin:0 0 1.6em;padding:0}
+.lead{font-size:clamp(20px,2.4vw,25px);line-height:1.5}
+.shots img{width:100%}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.shots figure,.fig{margin:0}
+.fig{margin:1.6em 0;max-width:820px}
+.pair figure{margin:0}
+.one .video{max-width:960px}
+figcaption{margin-top:8px;font-size:15px;color:var(--soft)}
+.wide{grid-column:1/-1}
+audio{display:block;width:100%}
+.video{aspect-ratio:16/9;background:#000}
+.video iframe{display:block;width:100%;height:100%;border:0}
+.video.tall{aspect-ratio:9/16;max-width:340px}
+.case ul.dots{list-style:disc;padding-left:1.3em;max-width:66ch}
+.links a,.clips p{display:block;padding:7px 0}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:1.6em 0}
+.one{grid-template-columns:minmax(0,1fr)}
+.back{display:inline-block;padding:10px 0;margin-top:18px}
+@media(max-width:760px){.shots{grid-template-columns:minmax(0,1fr)}.case{grid-template-columns:minmax(0,1fr);padding-top:34px}}
+</style>
+<style>
+.ops{background:var(--green);color:#fff;padding-block:clamp(40px,6vw,76px)}
+.ops h2{max-width:15em;letter-spacing:.02em;font-weight:300}
+.ops p{max-width:62ch;margin:20px 0 0;color:#e3efeb}
+.ops .nums{display:flex;flex-wrap:wrap;gap:24px 64px;margin:40px 0 52px;padding:0}
+.ops .nums div{display:flex;flex-direction:column-reverse}
+.ops dt{color:#d5e6e0}
+.ops dd{margin:0;font-size:44px;font-weight:300;line-height:1.15;color:var(--mint)}
+.line.full .live{font-weight:400;color:inherit}
+.line.full .live b{color:var(--mint)}
+.line.full span{display:block;margin-top:6px;color:#d5e6e0;font-size:15px;line-height:1.5;padding-right:8px}
+</style>
+<article data-view id="partner-onboarding">
+  <div class="ops"><div class="wrap">
+    <h2>From signed contract to live data in under 48 hours</h2>
+    <p>I ran external data and technology partnerships end to end at the Center for Tech and Civic Life (CTCL): selection, onboarding, technical delivery and renewal, as the sole owner of the relationship.</p>
+    <dl class="nums"><div><dt>Partners onboarded</dt><dd>6</dd></div><div><dt>Renewals managed</dt><dd>4</dd></div><div><dt>Contract to live access, for most partners</dt><dd>&lt;48h</dd></div><div><dt>Less processing time overall</dt><dd>35%</dd></div></dl>
+    <ol class="line full"><li><b>Selection &amp; Vetting</b><span>Assess partner fit, data needs, and technical readiness before a contract is signed.</span></li><li><b>Contract Signed</b><span>Kick off the internal handoff between legal, engineering, and partnerships.</span></li><li><b>Technical Onboarding</b><span>Configure access, credentials, and delivery pipelines alongside engineering.</span></li><li class=live><b>Live Data Access</b><span>Partner is receiving live ballot and election data, tracked on a shared dashboard.</span></li><li><b>Renewal &amp; Growth</b><span>Structured interviews and health metrics inform renewal and expansion conversations.</span></li></ol>
+  </div></div>
+  <div class="wrap case">
+    <div>
+      <h3>The problem</h3>
+      <p>Before this process existed, a new partner could wait three to six weeks between a signed contract and their first live data pull. Handoffs between legal, engineering, and partnerships happened over scattered email threads with no single owner, so requests stalled while everyone assumed someone else was moving them forward.</p>
+      <h3>What changed</h3>
+      <p>I mapped every step a partner touched from signature to first delivery, then rebuilt it around one clear owner and a fixed checklist that engineering and partnerships could both see. Every new partner moved through the same five stages, with credential and pipeline setup starting the moment a contract was countersigned, not after.</p>
+      <h3>How it was measured</h3>
+      <p>I built partner-facing dashboards that tracked data availability, delays, and completeness in real time, so partners could see their own status instead of asking for updates. That same visibility let me catch internal bottlenecks before a partner had to flag them.</p>
+      <h3>The result</h3>
+      <p>For most partners, contract-to-live-access time dropped from multiple weeks to under 48 hours. Some deliveries needed more work, and with those included, overall processing time fell by 35%.</p>
+      <p>Using that visibility and a structured interview process, I onboarded 6 new partner organizations and managed renewals for 4 existing partners, improving satisfaction and retention along the way.</p>
+      <a class="back" href="#work">Back to all work</a>
+    </div>
+    <div>
+      <h3>Visibility</h3>
+      <p>The dashboards gave every stakeholder the same real-time picture.</p>
+      <h3>Retention</h3>
+      <p>I ran structured interviews with key partners each renewal cycle and turned their feedback into concrete changes.</p>
     </div>
   </div>
-</nav>
+</article>
 
-<main id="top">
-
-  <!-- HERO -->
-  <header class="hero">
-    <div class="wrap">
-      <div class="hero-byline">
-        <img src="kellee-headshot.jpg" alt="Kellee Massey-Ruhlman" class="headshot">
-        <span class="eyebrow">PPartnership, Client & Process Operations Manager</span>
-      </div>
-      <h1>From signed contract to live data in under 48 hours.</h1>
-      <p class="lede">I run external data and technology partnerships end to end — selection, onboarding, technical delivery, renewal — as the sole owner of the relationship. Most recently at the Center for Tech and Civic Life, I onboarded 6 partner organizations, renewed 4 more, and built the process and dashboards that made data availability visible to everyone involved.</p>
-
-      <div class="stat-row">
-        <div class="stat"><span class="num">6</span><span class="label">Partners onboarded</span></div>
-        <div class="stat"><span class="num">4</span><span class="label">Renewals managed</span></div>
-        <div class="stat"><span class="num">&lt;48h</span><span class="label">Contract to live access</span></div>
-        <div class="stat"><span class="num">6 yrs</span><span class="label">In partnership operations</span></div>
-      </div>
-
-      <div class="hero-cta">
-        <a href="#pipeline" class="btn btn-primary" id="heroCaseLink">Read the case study</a>
-        <a href="#contact" class="btn btn-ghost">Get in touch</a>
-      </div>
+<article data-view id="field-guide">
+  <img class="hero" src="field-guide.jpg" width="2000" height="1125" alt="Two women standing on a Harlem sidewalk beneath the sign for Mother African Methodist Episcopal Zion Church">
+  <div class="wrap case">
+    <h2>The Field Guide to the Black Experience</h2>
+    <div>
+      <p class="lead">The Field Guide to the Black Experience is a sound walk through Harlem, that aims to give others an insight to the experiences that Black people have as they navigate their world.</p>
+      <p>These experiences are told in the form of auditory conversations and narratives, told by the people I interviewed, in their own voices.</p>
+      <p>I’m investigating the experiences black children and young adults have as they learn to navigate their world. Specifically, building a narrative around ‘the talk’, police brutality, navigating environments, and situations dealing with authority figures.</p>
+      <p>The Talk, narrowly defined, is a conversation Black parents/parental figures have with their children to tell them how to act when dealing police/authority figures, in the hope that they come home alive at the end of the encounter. More broadly, the talk can encompass other situations that as Black people, we have to consider to navigate the world we live in. The conversations found in the field guide, often begin with the talk and continue into a broader range of conversations.</p>
+      <p><a href="#call-to-action">Call to Action</a></p>
+      <p>Documentation and other insights: <a href="#itp-blog">my ITP blog</a></p>
+      <a class="back" href="#work">Back to all work</a>
     </div>
-  </header>
-
-  <!-- SIGNATURE: PIPELINE -->
-  <section class="pipeline" id="pipeline">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">How a partner goes live</span>
-        <h2>The pipeline I built at CTCL</h2>
-        <p>New election-data partners used to take weeks to get from a signed contract to live access. I redesigned the process end to end, working directly with partners and internal engineering. Here's what it looks like now.</p>
-      </div>
-
-      <div class="rail reveal">
-        <div class="node">
-          <div class="dot"></div>
-          <h3>Selection &amp; Vetting</h3>
-          <p>Assess partner fit, data needs, and technical readiness before a contract is signed.</p>
-        </div>
-        <div class="node">
-          <div class="dot"></div>
-          <h3>Contract Signed</h3>
-          <p>Kick off the internal handoff between legal, engineering, and partnerships.</p>
-        </div>
-        <div class="node">
-          <div class="dot"></div>
-          <h3>Technical Onboarding</h3>
-          <p>Configure access, credentials, and delivery pipelines alongside engineering.</p>
-        </div>
-        <div class="node is-live">
-          <div class="dot"></div>
-          <span class="tag">&lt;48 HRS</span>
-          <h3>Live Data Access</h3>
-          <p>Partner is receiving live ballot and election data, tracked on a shared dashboard.</p>
-        </div>
-        <div class="node">
-          <div class="dot"></div>
-          <h3>Renewal &amp; Growth</h3>
-          <p>Structured interviews and health metrics inform renewal and expansion conversations.</p>
-        </div>
-      </div>
-
-      <div class="pipeline-notes reveal">
-        <div class="note-card">
-          <span class="eyebrow">Visibility</span>
-          <p>Built and maintained partner-facing dashboards tracking data availability, delays, and completeness — giving every stakeholder the same real-time picture, and increasing partner satisfaction along the way.</p>
-        </div>
-        <div class="note-card">
-          <span class="eyebrow">Retention</span>
-          <p>Ran structured interviews with key partners each renewal cycle, turning feedback into concrete changes that improved satisfaction and retention across the base.</p>
-        </div>
-      </div>
-
-      <div class="case-toggle-row reveal">
-        <button class="case-toggle" id="caseToggle" aria-expanded="false" aria-controls="caseStudy">
-          <span>Read the full case study</span>
-          <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6l4 4 4-4"/></svg>
-        </button>
-      </div>
-
-      <div class="case-study" id="caseStudy" hidden>
-        <div class="case-diagram">
-          <svg class="duration-chart" viewBox="0 0 600 150" role="img" aria-label="Onboarding time dropped from three to six weeks down to under 48 hours">
-            <text x="0" y="20" class="chart-label">BEFORE</text>
-            <rect x="0" y="30" width="520" height="18" rx="4" class="bar-before"></rect>
-            <text x="530" y="44" class="chart-value">3–6 wks</text>
-
-            <text x="0" y="94" class="chart-label">AFTER</text>
-            <rect x="0" y="104" width="24" height="18" rx="4" class="bar-after"></rect>
-            <text x="34" y="118" class="chart-value">&lt;48 hrs</text>
-          </svg>
-        </div>
-
-        <div class="case-grid">
-          <div class="case-block">
-            <span class="case-num">The problem</span>
-            <p>Before this process existed, a new partner could wait three to six weeks between a signed contract and their first live data pull. Handoffs between legal, engineering, and partnerships happened over scattered email threads with no single owner, so requests stalled while everyone assumed someone else was moving them forward.</p>
-          </div>
-          <div class="case-block">
-            <span class="case-num">What changed</span>
-            <p>I mapped every step a partner touched from signature to first delivery, then rebuilt it around one clear owner and a fixed checklist that engineering and partnerships could both see. Every new partner moved through the same five stages, with credential and pipeline setup starting the moment a contract was countersigned — not after.</p>
-          </div>
-          <div class="case-block">
-            <span class="case-num">How it was measured</span>
-            <p>I built partner-facing dashboards that tracked data availability, delays, and completeness in real time, so partners could see their own status instead of asking for updates. That same visibility let me catch internal bottlenecks before a partner had to flag them.</p>
-          </div>
-          <div class="case-block">
-            <span class="case-num">The result</span>
-            <p>Contract-to-live-access time dropped from multiple weeks to under 48 hours. Using that visibility and a structured interview process, I onboarded 6 new partner organizations and managed renewals for 4 existing partners, improving satisfaction and retention along the way.</p>
-          </div>
-        </div>
-      </div>
+    <div>
+      <h3>Listen</h3>
+      <audio controls preload="none" src="field-guide.mp3" aria-label="The Field Guide to the Black Experience, full recording"></audio>
+      <figure class="fig"><img src="field-guide-map.jpg" alt="Map of a 0.59 mile walking loop in Harlem around West 135th Street" loading="lazy"></figure>
     </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">Experience log</span>
-        <h2>Where I've done this work</h2>
-        <p>Six years across nonprofit civic tech, freelance operations, and teaching — always at the point where partner relationships meet technical delivery.</p>
-      </div>
-
-      <div class="featured-role reveal">
-        <div class="role-org-row">
-          <div>
-            <h3>Center for Tech and Civic Life</h3>
-            <div class="org-meta">Chicago, IL (Remote) — ballot and election information data partnerships · Sep 2020 – Dec 2023</div>
-          </div>
-          <span class="featured-tag">FEATURED</span>
-        </div>
-
-        <div class="sub-role">
-          <div class="sub-role-head">
-            <span class="title">Partnership and Impact Manager</span>
-            <span class="dates">Jan 2023 – Dec 2023 <span class="status">· COMPLETE</span></span>
-          </div>
-          <ul class="bullets">
-            <li>Revamped and launched an end-to-end partner selection and onboarding process, cutting contract-to-live-access time to under 48 hours.</li>
-            <li>Onboarded 6 new partner organizations and managed year-over-year renewals for 4 existing partners as the sole individual contributor on partner relationships.</li>
-            <li>Conducted structured interviews with key partners, using the feedback to improve satisfaction and retention across the renewal base.</li>
-            <li>Coordinated with program and project managers on internal debriefs that fed directly into funder reports.</li>
-          </ul>
-        </div>
-
-        <div class="sub-role">
-          <div class="sub-role-head">
-            <span class="title">Technical Partnership Manager</span>
-            <span class="dates">Sep 2020 – Dec 2022 <span class="status">· COMPLETE</span></span>
-          </div>
-          <ul class="bullets">
-            <li>Built and maintained partner-facing dashboards tracking data availability, delays, and completeness.</li>
-            <li>Partnered with engineering and research teams to triage, debug, and resolve data delivery issues.</li>
-            <li>Ran a listening tour across partner organizations that led to a reorganization of team objectives the following year.</li>
-            <li>Built and grew the recruitment and collaboration pipeline for current and prospective data partners.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="log reveal">
-        <div class="log-row">
-          <div>
-            <div class="log-role">Part-Time Faculty, Design &amp; Technology</div>
-            <div class="log-org">The New School – Parsons School of Design</div>
-          </div>
-          <div class="log-desc">Teach project-based coursework on scoping, agile execution, and milestone planning; mentor 14–20 students per semester on delivery planning.</div>
-          <div class="log-dates">Jan 2023 – Present<span class="status">CURRENT</span></div>
-        </div>
-        <div class="log-row">
-          <div>
-            <div class="log-role">Data Analytics Extern</div>
-            <div class="log-org">Beats by Dre Project, Extern Inc.</div>
-          </div>
-          <div class="log-desc">Practiced client-facing success plans and workshops, and used SQL on survey, review, and social-listening data to produce summary reports.</div>
-          <div class="log-dates">Nov 2025 – Feb 2026</div>
-        </div>
-        <div class="log-row">
-          <div>
-            <div class="log-role">Chief of Staff (Freelance)</div>
-            <div class="log-org">Mentor Me Collective</div>
-          </div>
-          <div class="log-desc">Coordinated cross-functional projects and stakeholder communication, building tracking systems that improved delivery visibility.</div>
-          <div class="log-dates">Dec 2024 – Apr 2025</div>
-        </div>
-        <div class="log-row">
-          <div>
-            <div class="log-role">Project Management Track Lead (Volunteer)</div>
-            <div class="log-org">Grow With Google</div>
-          </div>
-          <div class="log-desc">Led the Project Management curriculum track for Google scholarship recipients, plus one-on-one mentorship.</div>
-          <div class="log-dates">Aug 2024 – Nov 2024</div>
-        </div>
-        <div class="log-row">
-          <div>
-            <div class="log-role">Research Resident</div>
-            <div class="log-org">NYU – Interactive Telecommunications Program</div>
-          </div>
-          <div class="log-desc">Built a SQL-based database system to speed up MVP prototyping for the Adaptive Design Project; coordinated a conference for 100+ participants.</div>
-          <div class="log-dates">Aug 2019 – Aug 2020</div>
-        </div>
-        <div class="log-row">
-          <div>
-            <div class="log-role">Junior Developer</div>
-            <div class="log-org">Ventech Solutions</div>
-          </div>
-          <div class="log-desc">Worked in agile sprint cycles building customer-facing applications — the hands-on developer background I still lean on with technical stakeholders.</div>
-          <div class="log-dates">Jan 2016 – Aug 2017</div>
-        </div>
-      </div>
+    <div class="wide shots">
+      <figure class=""><img src="field-guide-bench.jpg" alt="Two women sitting on a bench by a paved plaza, one wearing headphones" loading="lazy"></figure>
+      <figure class=""><img src="field-guide-walk.jpg" alt="Two women walking past a fenced playground" loading="lazy"></figure>
+      <figure class=""><img src="field-guide-church.jpg" alt="Two women on the sidewalk outside Mother African Methodist Episcopal Zion Church" loading="lazy"></figure>
+      <figure class=""><img src="field-guide-street.jpg" alt="Two women seen from behind, walking toward the church sign" loading="lazy"></figure>
+      <figure><div class="video"><iframe data-src="https://player.vimeo.com/video/337314114" title="ITP Thesis Week 2019: The Field Guide to the Black Experience" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption>ITP Thesis Week 2019</figcaption></figure>
+      <figure><div class="video"><iframe data-src="https://player.vimeo.com/video/332872916" title="Sound Walk Feedback" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption>Sound Walk Feedback</figcaption></figure>
     </div>
-  </section>
+  </div>
+</article>
 
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">Toolkit</span>
-        <h2>Core competencies</h2>
-      </div>
-
-      <div class="skill-grid reveal">
-        <div class="skill-card">
-          <span class="cat">Partner Selection &amp; Onboarding</span>
-          <ul>
-            <li>Contract-to-access process design</li>
-            <li>Partner vetting</li>
-            <li>Onboarding execution</li>
-          </ul>
-        </div>
-        <div class="skill-card">
-          <span class="cat">Partner &amp; Account Relationship Management</span>
-          <ul>
-            <li>Renewals</li>
-            <li>Structured customer interviews</li>
-            <li>Satisfaction &amp; retention tracking</li>
-          </ul>
-        </div>
-        <div class="skill-card">
-          <span class="cat">Data Partnership Operations</span>
-          <ul>
-            <li>Partner-facing dashboards</li>
-            <li>Data availability &amp; completeness tracking</li>
-            <li>Technical triage with engineering</li>
-          </ul>
-        </div>
-        <div class="skill-card">
-          <span class="cat">Stakeholder Communication &amp; Reporting</span>
-          <ul>
-            <li>Funder reporting &amp; internal debriefs</li>
-            <li>Customer stories</li>
-            <li>Cross-functional research collaboration</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="tool-tags reveal">
-        <span class="tool-tag">Asana</span>
-        <span class="tool-tag">Jira</span>
-        <span class="tool-tag">MS Project</span>
-        <span class="tool-tag">Smartsheet</span>
-        <span class="tool-tag">Airtable</span>
-        <span class="tool-tag">Salesforce</span>
-        <span class="tool-tag">Slack</span>
-        <span class="tool-tag">Google Workspace</span>
-        <span class="tool-tag">SQL</span>
-        <span class="tool-tag">Keynote</span>
-        <span class="tool-tag">Pages</span>
-        <span class="tool-tag">FileMaker</span>
-        <span class="tool-tag">Excel</span>
-      </div>
+<style>
+#zuckerbot{background:var(--night);color:#e9eeee}
+#zuckerbot .hero{object-position:50% 45%}
+#zuckerbot h2,#zuckerbot h3{color:var(--mesh)}
+#zuckerbot .asks li{font-size:19px;padding:12px 0;border-top:1px solid #3a4446}
+</style>
+<article data-view id="zuckerbot">
+  <img class="hero" src="zuckerbot.jpg" width="1600" height="843" alt="A glowing blue-green wireframe of a face on black">
+  <div class="wrap case">
+    <h2>Zuckerbot</h2>
+    <div>
+      <p class="lead">My role in the project was to write the code for the web application, allowing keywords in the questions to play videos that corresponded with keywords.</p>
+      <h3>Problem statement</h3>
+      <p>The promise of the Internet as a global system of networks in which citizens of the world can freely communicate with one another and access and share information to improve society has been compromised. Facebook is among the various platforms of social media using as a business model the collection of users’ private data to profile them and create likely targets for commercial advertising and paid political campaign pitches.</p>
+      <p>Agents with political agendas were then able to disseminate propaganda and fake news stories to vulnerable social-media users. A 2017 Pew Research Center study found that two-thirds of Americans got at least some of their news from social media. As early as 2013, a company called Cambridge Analytica used the private data of 87 million Facebook users to influence 44 elections in the U.S. and the U.K., including the 2016 U.S. presidential election resulting in a victory for Donald Trump, and the U.K. “Brexit” election.</p>
+      <p>In his recent testimony before the U.S. Congress, Facebook founder Mark Zuckerberg argued that users voluntarily sign away their privacy rights. Some of our team members feel that the founders of Facebook portrayed the platform as only a fun, free place for social interaction. Others believe that actually from the start, Facebook intended it as a profit-making platform based on the monetization of users’ data.</p>
+      <p>One problem is that many users do not read the fine print in Facebook’s privacy agreement, which is hundreds of words long and only has one check-mark at the end. Many Facebook users are not aware that their political leanings, every one of their “likes,” their purchases, their contacts, and even the data of their friends can be mined by Facebook. Another problem is that with the preponderance of fake news being disseminated, many citizens without professional journalism skills may not know how to factcheck an article and determine its validity.</p>
+      <p>Our goal is to raise awareness of citizens as to how our data is being collected and used by Facebook. How we have become targets of propaganda and untrue or incorrect news stories (fake news) and how to tell the difference from the truth (unfake news).</p>
+      <h3>Project concept: The Great &amp; Powerful ZUCK!</h3>
+      <p>We will enlist the help of Mark Zuckerberg himself to raise awareness and educate people on the current problems with Facebook, by using his own statements, and mining words from those statements which will provide answers that will be more forthcoming than his Congressional testimony. We will develop an Interactive website experience for users to ask Mark Zuckerberg any questions to gain a response.</p>
+      <p>We will use his testimonial response clip in Adobe After Effects to create The Great &amp; Powerful Zuck. We will then code an interactive Q+A session in which his answers to users’ questions will be more forthcoming and therefore more informative to those asking the questions. We recognize the irony of toying with Mr. Zuckerberg’s words but we hope the result is to educate and perhaps, entertain.</p>
+      <h3>Final questions</h3>
+      <ul class="asks">
+        <li>Was enough information given about Cambridge Analytica?</li>
+        <li>How much data does Facebook access?</li>
+        <li>Is Facebook a security threat?</li>
+        <li>Are you the best person to lead Facebook?</li>
+      </ul>
+      <a class="back" href="#work">Back to all work</a>
     </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="wrap">
-      <div class="edu-grid reveal">
-        <div>
-          <h3>Education</h3>
-          <div class="edu-item">
-            <div class="deg">MPS, Interactive Telecommunications Program</div>
-            <div class="school">New York University · 2019</div>
-          </div>
-          <div class="edu-item">
-            <div class="deg">BS, Technology</div>
-            <div class="school">Kent State University · 2003</div>
-          </div>
-        </div>
-        <div>
-          <h3>Certifications</h3>
-          <ul class="cert-list">
-            <li>Scrum Master Certified (SMC)</li>
-            <li>PMP — In Progress</li>
-            <li>Project Management Professional Certificate</li>
-            <li>Digital Adoption Certification</li>
-            <li>Product-Led Certification</li>
-          </ul>
-        </div>
-      </div>
+    <div>
+      <h3>Course</h3>
+      <p>Tech, Media, and Democracy<br>Prof. Justin Hendrix</p>
+      <h3>Team members</h3>
+      <ul><li>Cherisha Agarwal</li><li>Michael Allen Fuller</li><li>Kellee D Massey</li><li>Joanna Molloy</li><li>Joanna Yen</li></ul>
     </div>
-  </section>
+  </div>
+</article>
 
+<article data-view id="call-to-action">
+  <div class="wrap case one">
+    <h2>Call to Action</h2>
+    <div>
+      <p class="lead">Now that you've completed the Field Guide, perhaps you're wondering what you can do going forward to be a better ally. Perhaps you'd like to know what organizations you can support, what books/websites are good for research, people you can learn from, or maybe just hear more experiences.</p>
+      <p>Here, you'll find links, people to follow, and sound clips that didn't make it into the Field Guide.</p>
+    </div>
+    <div>
+      <h3>More Experiences</h3>
+      <div class="pair clips"><div><p>Khensu-Ra Navigating White Spaces</p><audio controls preload="none" src="khensu-ra-navigating-white-spaces.mp3" aria-label="Khensu-Ra Navigating White Spaces"></audio></div><div><p>Khensu-Ra What I wish I knew</p><audio controls preload="none" src="khensu-ra-what-i-wish-i-knew.mp3" aria-label="Khensu-Ra What I wish I knew"></audio></div><div><p>Khensu-Ra Driving</p><audio controls preload="none" src="khensu-ra-driving.mp3" aria-label="Khensu-Ra Driving"></audio></div><div><p>Luna experiences with Authority</p><audio controls preload="none" src="luna-experiences-with-authority.mp3" aria-label="Luna experiences with Authority"></audio></div><div><p>Luna - Codeswitching</p><audio controls preload="none" src="luna-codeswitching.mp3" aria-label="Luna - Codeswitching"></audio></div><div><p>Luna - kids</p><audio controls preload="none" src="luna-kids.mp3" aria-label="Luna - kids"></audio></div></div>
+    </div>
+    <div class="pair">
+      <div><h3>People to Follow</h3><div class="links"><a href="https://lannan.georgetown.edu/Johnetta-Elzie">Johnetta Elzie</a><a href="http://www.brittneycooper.com/">Brittney Cooper</a><a href="https://eveewing.com/about">Eve L. Ewing</a><a href="https://www.jamilahlemieux.com/">Jamilah Lemieux</a><a href="http://www.roxanegay.com/">Roxane Gay</a><a href="http://www.ashleycford.net/">Ashley C Ford</a><a href="https://www.breenewsome.com/">Bree Newsome</a><a href="http://feministajones.com/">Feminista Jones</a><a href="https://twitter.com/brokeymcpoverty">Tracy Clayton</a><a href="http://www.reignofapril.com/">April Reign</a><a href="https://brittanypacknett.com/bio">Brittany Packnett</a><a href="https://twitter.com/prisonculture">Prison Culture</a><a href="https://www.franchesca.net/">Franchesca Ramsey (Chescaleigh)</a></div></div>
+      <div><h3>Organizations</h3><div class="links"><a href="https://blacklivesmatter.com/">Black Lives Matter</a><a href="https://www.naacp.org/">NAACP</a><a href="https://alp.org/">Audre Lourde Project</a><a href="https://www.millionhoodies.net/about">Million Hoodies</a><a href="https://www.obama.org/mbka/">My Brother's Keeper</a><a href="https://www.nbwji.org/">National Black Women's Justice Institute</a><a href="https://www.twocc.us/">Trans Women of Color Collective</a><a href="https://baji.org/">Black Alliance for Just Immigration</a><a href="https://www.trayvonmartinfoundation.org/">Trayvon Martin Foundation</a></div></div>
+      <div><h3>Books &amp; Online Resources</h3><div class="links"><a href="https://www.youtube.com/playlist?list=PLLreUsexUtEO-afC42WdPtaBMQDYUEOOM">MTV's Decoded with Chescaleigh</a><a href="https://newint.org/features/2018/03/15/be-a-better-ally">Six Ways to be a Better Ally</a><a href="http://www.blacklivesmattersyllabus.com/fall2016/">Black Lives Matter Syllabus</a><a href="https://www.carvenslissaint.com/">'Target Practice' - Carvens Lissaint</a></div></div>
+    </div>
+    <a class="back" href="#field-guide">Back to the Field Guide</a>
+  </div>
+</article>
+
+<article data-view id="whack-a-mole">
+  <div class="wrap case">
+    <h2>Interactive Whack-A-Mole</h2>
+    <div>
+      <p>My initial idea was to recreate a whack-a-mole game in browser, and possibly add components to it using skills learned in PComp.</p>
+      <p>I decided to also use the idea for a PComp final as well. After getting feedback from my PComp classmates, I decided to make it more than just clicking around the screen.</p>
+      <p>My idea is to project the moles (and a few surprise images) onto the wall in a random pattern that users will be able to "whack" with a real mallet.</p>
+      <p>Audio files will be used to add to the interactiveness of the sketch, with sounds played when the user hits a mole, when they miss, when the timer runs out, and when the score is shown.</p>
+      <h3>Feedback/notes</h3>
+      <p>I received a lot of good, consistent, feedback during my PComp class on Wednesday. For the most part, feedback centered around making the mallet more squishy, and making improvements to the game to make it more interesting.</p>
+      <p>I've highlighted the suggestions I plan on implementing:</p>
+      <ul class="dots"><li>squishier mallet to provide more bounce-back and to create a less sharp noise.</li><li>different types of moles for variety.</li><li>a few flashy moles that are worth more points.</li><li>addition of noises when moles are hit or missed.</li><li>addition of different surprise images.</li></ul>
+      <p>Suggestions I'd like to add if time allows:</p>
+      <ul class="dots"><li>different levels of difficulty.</li><li>reduction of points if moles are missed, etc.</li></ul>
+      <p><a href="https://kelsin33.github.io/wack-a-mole-game/">Play Whack-A-Mole</a></p>
+      <a class="back" href="#work">Back to all work</a>
+    </div>
+    <div><div class="video tall"><iframe data-src="https://player.vimeo.com/video/247978981" title="Whack-A-Mole" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div></div>
+    <div class="wide shots">
+      <figure class=""><img src="whack-a-mole-mallet.jpg" alt="A mallet wrapped in a red bandana on a table lit by the projected game" loading="lazy"></figure>
+      <figure class=""><img src="whack-a-mole-setup.jpg" alt="A laptop on a stand beside a round table with the game projected on it and the red mallet on top" loading="lazy"></figure>
+      <figure class=""><img src="whack-a-mole-table.jpg" alt="The projected game board and score on a metal table, with the red mallet resting below it" loading="lazy"></figure>
+      <figure class=""><img src="whack-a-mole-4.jpg" alt="The projected table beside a laptop running the game" loading="lazy"></figure>
+      <figure class=""><img src="whack-a-mole-5.jpg" alt="An Arduino board wired to sensors taped across a white board" loading="lazy"></figure>
+      <figure class=""><img src="whack-a-mole-6.jpg" alt="The red mallet resting on the lit table" loading="lazy"></figure>
+    </div>
+  </div>
+</article>
+
+<article data-view id="momotaro">
+  <div class="wrap case one">
+    <h2>Momotaro, The Peach-Boy</h2>
+    <div>
+      <p>For the second section of Animation, I'm working with <a href="https://kaaaaathy.wordpress.com">Kathy Wu</a> on telling a story through animation with After Effects.</p>
+      <p>After spending an afternoon researching little known folktales, we decided on Momotaro, a folktale from Japan. In the story, Momotaro, or Peach-Boy, is born out of a peach found by an old woman doing laundry. He goes on to be raised by a childless couple, and has adventures with animal friends he finds along the way.</p>
+      <p><a href="http://etc.usf.edu/lit2go/72/japanese-fairy-tales/4845/momotaro-or-the-story-of-the-son-of-a-peach/">Link to the folktale</a></p>
+      <p>Thus far, we've storyboarded the arc we want to tell, and have begun creating assets in photoshop to animate in After Effects. Still learning, but making progress.</p>
+      <p>I've found creating the assets and animations to be fun, even if at times its frustrating learning as I go. I'm looking forward to continuing to work on this project and seeing how it turns out.</p>
+      <a class="back" href="#work">Back to all work</a>
+    </div>
+  </div>
+</article>
+
+<article data-view id="marshmallows">
+  <div class="wrap case one">
+    <h2>March of the Marshmallows</h2>
+    <div>
+      <p class="lead">Collaborative project with <a href="http://blog.jzhong.today/">Jillian</a> and Marco about a homicidal marshmallow blob.</p>
+      <div class="video"><iframe data-src="https://player.vimeo.com/video/240929174" title="March of the Marshmallows" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+      <a class="back" href="#work">Back to all work</a>
+    </div>
+  </div>
+</article>
+
+<article data-view id="chatter">
+  <div class="wrap case one">
+    <h2>Chatter</h2>
+    <div>
+      <p>During the UXC at General Assembly, I was required to come up with a problem to solve revolving around communication. My initial idea, was to develop an app that would help displaced populations communicate with family and friends. After researching the idea, and realizing that the scope of that project was too big for the course, I pivoted to creating a messaging app.</p>
+      <p>Chatter was born out of a desire to design an application that would meet the needs of a user with anxiety. After speaking with a friend who’s anxiety was such that having to keep track of multiple messaging applications, led her to want to communicate less with family and friends.</p>
+      <h3>Use Case &amp; Problem Statement</h3>
+      <p>After working all day in customer service, I need a way to communicate in a way that minimizes my anxiety, so that I’m not overwhelmed by the amount of effort it takes. If I can find all of my messages in one place, I’m not as anxious about having to switch between multiple applications on top of communicating.</p>
+      <p>We believe that by creating an application that aggregates messages for Claire, we will achieve a more effective way for her to communicate. We will know this to be true when she is able to communicate with less anxiety.</p>
+      <h3>The Problem</h3>
+      <p>People need a way to communicate quickly and effectively with friends and family. Users can become frustrated by technology that is overly complicated, without clear direction on how the application functions.</p>
+      <p>Based on my use case and problem statement, I began to brainstorm features that I might want to use.</p>
+      <h3>Personas</h3>
+      <div class="pair"><figure class=""><img src="chatter-persona-1.jpg" alt="First persona sheet, with needs, frustrations, preferred communication and scenario" loading="lazy"></figure><figure class=""><img src="chatter-persona-2.jpg" alt="Second persona sheet, with goals, frustrations, preferred communication and scenario" loading="lazy"></figure></div>
+      <h3>Research Goals</h3>
+      <ul class="dots"><li>How people interact with others using technology.</li><li>Ways to improve how people with less access to technology can interact with others, including over large distances.</li><li>What avenues are there for people to connect quickly , securely, and with minimal cost.</li><li>How displaced people connect and communicate using technology and how to improve it.</li></ul>
+      <h3>Research Assumptions</h3>
+      <p>My assumption was that people would use phones (call, text, messaging applications) to do the bulk of their communicating.</p>
+      <p>I expected that the younger generations would gravitate toward social media when they communicated, and that older generations would rely more on phone calls and postal mail.</p>
+      <h3>User Interviews</h3>
+      <p>I conducted interviews with a case study of four people from different economic backgrounds, technical skills, and age groups. The questions I asked centered around how people interact with others using technology, how they preferred to communicate, how often they communicated with others, and what factors kept them from communicating with others.</p>
+      <figure class="fig"><img src="chatter-sort.jpg" alt="Colored sticky notes grouped under headings on a wooden surface" loading="lazy"></figure>
+      <p>I used card sorting to help determine which items would fall under which headings in the menu. I then asked my testers to sort them as they would expect to see them.</p>
+      <div class="pair"><figure class=""><img src="chatter-sort-1.jpg" alt="Card sort by the first user" loading="lazy"><figcaption>First User's Sort</figcaption></figure><figure class=""><img src="chatter-sort-2.jpg" alt="Card sort by the second user" loading="lazy"><figcaption>Second User's Sort</figcaption></figure></div>
+      <h3>Project Proposal</h3>
+      <p>Objective: To foster better communication between people regardless of location, tech savvy, or equipment.</p>
+      <p>From my research, I learned that users want an easy way to keep in contact with friends and family, both local, and miles away. The biggest issue that seemed to keep users from interacting with others was often one of two things. Either the technology they were using didn’t work as they’d like, or issues outside of their control kept them from being able to communicate. The goal of this project is to give users an application that addresses their technological needs, in hopes of reducing the stress that might occur when communicating with others. The target audience is 25 and up, with a focus on the 25-45 age range.</p>
+      <h3>Features</h3>
+      <ul class="dots"><li>Aggregates from other messaging apps - retain anonymity if available</li><li>Group chat</li><li>Ability to create multiple groups as needed</li><li>Add, block, and remove participants as needed</li><li>Customizable interface</li><li>Avatar</li><li>Background</li><li>Banner</li><li>Sound notifications</li><li>Moves seamlessly between mobile and desktop apps depending on user needs</li><li>No loss of messages when switching between applications</li><li>Won’t be forced to sign out of one application when working in another</li></ul>
+      <p>For this application, the Minimum Viable Product would have to include the ability to aggregate from other apps and moving seamlessly between mobile and desktop apps.</p>
+      <figure class="fig"><img src="chatter-features.jpg" alt="Feature grid from low to high cost and essential to nice to have. Essential and low cost: chat aggregation, mobile to desktop application, group chat" loading="lazy"></figure>
+      <p>After I started my research, and got feedback from the users, I began sketching wireframes on notebook paper before moving to index cards.</p>
+      <figure class="fig"><img src="chatter-sketches.jpg" alt="Early sketches of the app" loading="lazy"></figure>
+      <figure class="fig"><img src="chatter-wireframes-paper.jpg" alt="Paper wireframes of the app" loading="lazy"></figure>
+      <figure class="fig"><img src="chatter-user-flows.jpg" alt="User flow diagram for the app" loading="lazy"></figure>
+      <p>After making a few adjustment based on user feedback from paper testing, I began making hi resolution wireframes with Sketch.</p>
+      <figure class="fig"><img src="chatter-wireframes.jpg" alt="High resolution wireframes made in Sketch" loading="lazy"></figure>
+      <p>With feedback from my mentor, a second round of adjustments were made before using InVision to make them interactive.</p>
+      <figure class="fig"><img src="chatter-prototype.jpg" alt="Screens from the interactive InVision prototype" loading="lazy"></figure>
+      <h3>Usability Test Feedback</h3>
+      <p>Pain Points &amp; Highlights</p>
+      <ul class="dots"><li>Screens with little text doesn’t give enough direction</li><li>Better use of back button throughout app to help navigation needed</li></ul>
+      <h3>What’s Next</h3>
+      <p>UX Improvements to be made</p>
+      <ul class="dots"><li>Add back button to navigation to alleviate extra clicks when using menu button</li><li>Add clarification text to linked accounts screen</li></ul>
+      <p><a href="chatter-slides.pdf" target="_blank" rel="noopener">UXC Slides (PDF)</a></p>
+      <a class="back" href="#work">Back to all work</a>
+    </div>
+  </div>
+</article>
+
+<style>
+/* One typeface, four jobs: spaced titles, a light statement, bold labels, regular reading text */
+.about{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:56px 72px;padding-block:44px 84px;align-items:start}
+.about .photo{width:100%;aspect-ratio:3/4;object-fit:cover}
+.about h2{font-size:26px}
+.about .bio .say{font-size:clamp(26px,3.3vw,40px);font-weight:300;line-height:1.3;margin:18px 0 30px;max-width:20em;text-wrap:balance}
+.about .bio p:not(.say){margin:0 0 1.15em;max-width:62ch}
+.about .open{margin-top:28px!important;padding-top:20px;border-top:1px solid #ddd}
+.about .bio a{text-decoration-thickness:1px}
+.about .cv{grid-column:1/-1;display:grid;grid-template-columns:subgrid;row-gap:44px}
+.about .cv h3{padding-top:14px}
+.about .cv .rows{list-style:none;margin:0;padding:0;border-bottom:1px solid #ddd}
+.about .cv .rows>li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 24px;padding:14px 0;border-top:1px solid #ddd}
+.about .cv .rows>li>span{grid-column:1;color:var(--soft)}
+.about .cv li p,.about .cv .dots{grid-column:1/-1;margin:8px 0 0;max-width:66ch}
+.about .cv .dots{padding-left:1.2em;list-style:disc}
+.about .cv .dots li{margin-top:4px}
+.about .cv time{grid-area:1/2;color:var(--soft);font-variant-numeric:tabular-nums}
+@media(max-width:760px){.about,.about .cv{grid-template-columns:minmax(0,1fr)}.about{gap:32px;padding-top:12px}.about .cv{row-gap:10px}.about .cv .rows+h3{margin-top:26px}}
+</style>
+<article data-view id="about">
+  <div class="wrap about">
+    <img class="photo" src="kellee.jpg" width="960" height="1280" alt="Kellee Massey-Ruhlman outdoors, with long locs, dark-framed glasses and a gray T-shirt">
+    <div class="bio">
+      <h2>About</h2>
+      <p class="say">I work between technical teams and the people who rely on them.</p>
+      <p>I’m a program and partnerships manager with a software development background. At the Center for Tech and Civic Life, I was the main contact for 10 partner organizations. I also <a href="#partner-onboarding">redesigned how new partners came on board</a>. Most got their data within 48 hours of signing, and processing time across all deliveries, including the more complex ones, fell by 35%.</p>
+      <p>I teach, too. I led design and technology studios at Parsons School of Design, and I now teach computer science and STEAM to Grades 1–6 in Thailand.</p>
+      <p>Most of the creative projects on this site come from my master’s at NYU’s Interactive Telecommunications Program, including my thesis, <a href="#field-guide">The Field Guide to the Black Experience</a>.</p>
+      <p class="open"><b>Open to new opportunities.</b> I’m available from April 2027, for remote work or relocation. <a href="#contact">Get in touch</a></p>
+    </div>
+    <div class="cv">
+      <h3>Experience</h3>
+      <ul class="rows">
+        <li><b>Computer Science Teacher</b><span>Demonstration School of Silpakorn University, Thailand</span><time>2025 – now</time><p>Teach computer science and STEAM to Grades 1–6 through project-based lessons.</p></li>
+        <li><b>Data Analytics Extern</b><span>Beats by Dre Project, Extern Inc.</span><time>2025 – 2026</time><p>Practiced client-facing success plans and workshops, and used SQL on survey, review, and social-listening data to produce summary reports.</p></li>
+        <li><b>Chief of Staff (Freelance)</b><span>Mentor Me Collective</span><time>2024 – 2025</time><p>Coordinated cross-functional projects and stakeholder communication, building tracking systems that improved delivery visibility.</p></li>
+        <li><b>Project Management Track Lead (Volunteer)</b><span>Grow With Google</span><time>2024</time><p>Led the Project Management curriculum track for Google scholarship recipients, plus one-on-one mentorship.</p></li>
+        <li><b>Part-Time Faculty, Design &amp; Technology</b><span>Parsons School of Design, The New School</span><time>2023 – 2025</time><p>Taught project-based coursework on scoping, agile execution, and milestone planning, and mentored 14–20 students per semester on delivery planning.</p></li>
+        <li><b>Partnership and Impact Manager</b><span>Center for Tech and Civic Life</span><time>2023</time><ul class="dots"><li>Revamped and launched an end-to-end partner selection and onboarding process, cutting contract-to-live-access time to under 48 hours for most partners and overall processing time by 35%.</li><li>Onboarded 6 new partner organizations and managed year-over-year renewals for 4 existing partners as the sole individual contributor on partner relationships.</li><li>Conducted structured interviews with key partners, using the feedback to improve satisfaction and retention across the renewal base.</li><li>Coordinated with program and project managers on internal debriefs that fed directly into funder reports.</li></ul></li>
+        <li><b>Technical Partnership Manager</b><span>Center for Tech and Civic Life</span><time>2020 – 2022</time><ul class="dots"><li>Built and maintained partner-facing dashboards tracking data availability, delays, and completeness.</li><li>Partnered with engineering and research teams to triage, debug, and resolve data delivery issues.</li><li>Ran a listening tour across partner organizations that led to a reorganization of team objectives the following year.</li><li>Built and grew the recruitment and collaboration pipeline for current and prospective data partners.</li></ul></li>
+        <li><b>Research Resident</b><span>NYU Interactive Telecommunications Program</span><time>2019 – 2020</time><p>Built a SQL-based database system to speed up MVP prototyping for the Adaptive Design Project, and coordinated a conference for 50 participants.</p></li>
+        <li><b>Junior Developer</b><span>Ventech Solutions</span><time>2016 – 2017</time><p>Worked in agile sprint cycles building customer-facing applications.</p></li>
+      </ul>
+      <h3>Skills</h3>
+      <ul class="rows">
+        <li><b>Partner selection and onboarding</b><span>Contract-to-access process design, partner vetting, onboarding execution</span></li>
+        <li><b>Partner and account relationship management</b><span>Renewals, structured customer interviews, satisfaction and retention tracking</span></li>
+        <li><b>Data partnership operations</b><span>Partner-facing dashboards, data availability and completeness tracking, technical triage with engineering</span></li>
+        <li><b>Stakeholder communication and reporting</b><span>Funder reporting and internal debriefs, customer stories, cross-functional research collaboration</span></li>
+        <li><b>Tools</b><span>Asana, Jira, MS Project, Smartsheet, Airtable, Salesforce, Slack, Google Workspace, SQL, Keynote, Pages, FileMaker, Excel</span></li>
+      </ul>
+      <h3>Education</h3>
+      <ul class="rows">
+        <li><b>MPS, Interactive Telecommunications Program</b><span>New York University</span></li>
+        <li><b>BS, Technology</b><span>Kent State University</span></li>
+      </ul>
+      <h3>Certifications</h3>
+      <ul class="rows">
+        <li><b>Scrum Master Certified (SMC)</b></li>
+        <li><b>Google Project Management Professional Certificate</b></li>
+        <li><b>Digital Adoption Certification</b></li>
+        <li><b>Product-Led Certification</b></li>
+        <li><b>PMP, in progress</b></li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<style>
+.contact{padding-block:44px 84px;max-width:680px}
+.contact h2{font-size:26px}
+.contact .say{font-size:clamp(26px,3.3vw,40px);font-weight:300;line-height:1.3;margin:18px 0 14px;text-wrap:balance}
+.contact label{display:block;margin:24px 0 6px;font-weight:700}
+.contact input,.contact textarea{display:block;width:100%;padding:12px 14px;font:inherit;color:inherit;background:#fff;border:1px solid #767676;border-radius:0}
+.contact textarea{min-height:180px;resize:vertical}
+.contact input:focus-visible,.contact textarea:focus-visible,.contact button:focus-visible{outline:3px solid #0088cb;outline-offset:2px}
+.contact button{margin-top:26px;padding:14px 30px;font:inherit;font-weight:700;color:#fff;background:var(--ink);border:0;cursor:pointer}
+.contact button:hover{background:#000}
+.contact button:disabled{opacity:.6;cursor:default}
+.contact .trap{display:none}
+.contact [role=status]{margin:18px 0 0;font-weight:700}
+</style>
+<article data-view id="contact">
+  <div class="wrap"><div class="contact">
+    <h2>Contact</h2>
+    <p class="say">Have a role or a project in mind?</p>
+    <p>I’m open to new opportunities from April 2027. Send me a note and I’ll reply by email.</p>
+    <!-- Messages go to Formspree, which forwards them by email -->
+    <form id="contact-form" action="https://formspree.io/f/xaejpgdr" method="POST">
+      <label for="cf-name">Name</label>
+      <input id="cf-name" name="name" autocomplete="name" required>
+      <label for="cf-email">Your email</label>
+      <input id="cf-email" name="email" type="email" autocomplete="email" required>
+      <label for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" required></textarea>
+      <input class="trap" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Send message</button>
+      <p role="status"></p>
+    </form>
+  </div></div>
+</article>
+
+<style>
+.blog{padding-block:44px 84px}
+.blog h2{font-size:26px}
+.blog .say{margin:18px 0 26px}
+.blog>p{max-width:66ch}
+.posts{list-style:none;margin:0;padding:0;border-bottom:1px solid #ddd}
+.posts a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;padding:22px 0;border-top:1px solid #ddd;text-decoration:none}
+.posts b{font-size:22px;line-height:1.35}
+.posts a:hover b{text-decoration:underline}
+.posts time{color:var(--soft)}
+.posts span{grid-column:1/-1;color:var(--soft);max-width:66ch}
+@media(max-width:640px){.posts a{grid-template-columns:minmax(0,1fr)}}
+.post{max-width:calc(66ch + 40px)}
+.post h2{font-size:clamp(28px,4vw,42px);font-weight:300;letter-spacing:0;line-height:1.25}
+.post>time{display:block;margin:14px 0 30px;color:var(--soft)}
+.post h3{margin:2em 0 .6em}
+.post p{margin:0 0 1.15em}
+.post figure{margin:0 0 32px}
+</style>
+<!-- BLOG: to add a post, copy the "a-return-to-coding" article below, give it a new id, and add a matching <li> at the top of this list -->
+<article data-view id="blog">
+  <div class="wrap blog">
+    <h2>Blog</h2>
+    <p class="say">Notes on code, making things, and telling stories with technology.</p>
+    <ul class="posts">
+      <li><a href="#a-return-to-coding"><b>A return to coding, being creative, and making stuff.</b><time datetime="2024-12-29">Dec 29, 2024</time><span>Brushing up on JavaScript, and getting back to work that sits at the intersection of art and code.</span></a></li>
+    </ul>
+  </div>
+</article>
+
+<article data-view id="a-return-to-coding">
+  <div class="wrap blog"><div class="post">
+    <h2>A return to coding, being creative, and making stuff.</h2>
+    <time datetime="2024-12-29">Dec 29, 2024</time>
+    <figure><img src="blog-return-to-coding.jpg" alt="A Black woman in a yellow chair next to a Python book, a MacBook on her lap and her hands on the keys" loading="lazy"><figcaption>Photo credit: <a href="https://nappy.co/">nappy.co</a></figcaption></figure>
+    <p>Hi, I'm Kellee. And this will be where I'll be writing about brushing up on JavaScript, learning what's changed, and getting back to creating work that sits at the intersection of art and code. For the last year and a half, I've been teaching Studio and Thesis classes for Parsons Design and Technology department, and I'm biased, but I've had some of the most creative folks in my classes.</p>
+    <p>They've inspired me to actually do the thing I'm always telling them to do. Get out of your head and make the thing. Doesn't matter if it's where you want in the end, you're always going to be refining and polishing your work. So 2025 is going to be the year of creating &amp; posting things no matter if I think they're good or not, and finding new ways to tell stories that matter. And who knows, maybe this'll be the year that I finally learn Python.</p>
+    <h3>Getting back to being a developer</h3>
+    <p>It's been fun getting back into the swing of things and working on some Coursera certs. I enjoy working with customers, but I'm also interested in being more technical again.</p>
+    <p>The main point of this blog is to be a devlog. A living document of my processes, achievements, opportunities for growth, and things I find interesting. It's also a way of keeping myself accountable while giving me a place to see how far I've come.</p>
+    <h3>Creating, posting, iterating, and storytelling</h3>
+    <p>I'm thinking about doing a 30 days of code to get in the habit of coding something outside of my coursework, and I'll post it here. Keeping a grad school blog for classes was helpful, and I'm hoping this will be as well. Storytelling has always been something I'm passionate about, and finding ways to tell the stories that matter through technology is something I'm excited to get back to.</p>
+    <p>So, if you've made it this far, thanks for reading, and hopefully you'll be back.</p>
+    <a class="back" href="#blog">Back to the blog</a>
+  </div></div>
+</article>
+
+<!-- ITP BLOG: when the rebuilt blog has its own address, change both href="#itp-blog" links (menu and Field Guide) to it and delete this article -->
+<article data-view id="itp-blog">
+  <div class="wrap blog">
+    <h2>ITP Blog</h2>
+    <p class="say">The blog I kept as a student at NYU’s Interactive Telecommunications Program.</p>
+    <p>I’m rebuilding it now. Until it’s back, here are the class projects and thesis from that time.</p>
+    <ul class="posts">
+      <li><a href="#field-guide"><b>The Field Guide to the Black Experience</b><span>Thesis</span></a></li>
+      <li><a href="#whack-a-mole"><b>Interactive Whack-A-Mole</b><span>Physical Computing final</span></a></li>
+      <li><a href="#momotaro"><b>Momotaro, The Peach-Boy</b><span>Animation</span></a></li>
+      <li><a href="#marshmallows"><b>March of the Marshmallows</b><span>With Jillian and Marco</span></a></li>
+    </ul>
+  </div>
+</article>
 </main>
 
-<footer class="contact" id="contact">
+
+
+
+<style>
+footer{background:var(--ink);color:#fff;padding:52px 0 40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:22px 60px;align-items:baseline;justify-content:space-between}
+footer h2{font-size:28px}
+footer ul{display:flex;flex-wrap:wrap;gap:4px 28px;list-style:none;margin:0;padding:0}
+footer li a{display:block;padding:10px 0}
+footer p{flex-basis:100%;margin:8px 0 0;font-size:14px;color:#cfcfcf}
+</style>
+<footer>
   <div class="wrap">
-    <span class="eyebrow">Get in touch</span>
-    <h2>Let's talk about your next partner.</h2>
-    <p class="lede">Whether you're building a partner program from scratch or need someone to own the ones you already have, I'd like to hear about it.</p>
-
-    <div class="contact-chips">
-      <a class="chip" href="mailto:kdmassey2@gmail.com">kdmassey2@gmail.com</a>
-      <a class="chip" href="tel:+16146342820">+1 614-634-2820</a>
-      <a class="chip" href="https://www.linkedin.com/in/kellee-massey/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-
-    <div class="foot-line">
-      <span>Kellee Massey-Ruhlman</span>
-      <span>Partnership &amp; Data Partner Manager</span>
-    </div>
+    <h2><a href="#contact">Contact</a></h2>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/kellee-massey/">LinkedIn</a></li>
+      <li><a href="https://github.com/Kelsin33">GitHub</a></li>
+    </ul>
+    <p>© 2026 Kellee Massey-Ruhlman</p>
   </div>
 </footer>
 
 <script>
-  // Theme toggle — remembers the visitor's choice; falls back to session-only if storage is blocked
-  const root = document.documentElement;
-  const themeToggle = document.getElementById('themeToggle');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
-  let userSetTheme = false;
+{
+  // Each project has its own link, e.g. kelleemassey.com/#zuckerbot
+  const views = [...document.querySelectorAll('[data-view]')];
+  const show = () => {
+    const id = location.hash.slice(1);
+    const view = views.find(v => v.id === id) || views[0];
+    views.forEach(v => v.classList.toggle('on', v === view));
+    // Load a page's videos when it opens; stop its video and audio when you leave
+    document.querySelectorAll('iframe[data-src]').forEach(f => {
+      if (!view.contains(f)) f.removeAttribute('src');
+      else if (!f.src) f.src = f.dataset.src;
+    });
+    document.querySelectorAll('audio').forEach(a => { if (!view.contains(a)) a.pause(); });
+    const h = view.id === 'work' ? null : view.querySelector('h2');
+    document.title = h ? (view.id === 'about' ? 'About' : h.textContent) + ' | Kellee Massey-Ruhlman' : 'Kellee Massey-Ruhlman';
+    scrollTo(0, 0);
+  };
+  document.documentElement.classList.add('js');
+  addEventListener('hashchange', show);
+  show();
 
-  function getStoredTheme(){
-    try { return localStorage.getItem('kmr-theme'); }
-    catch (e) { return null; }
-  }
-  function storeTheme(value){
-    try { localStorage.setItem('kmr-theme', value); }
-    catch (e) { /* storage unavailable — theme just won't persist this session */ }
-  }
-
-  function applyTheme(isDark){
-    root.setAttribute('data-theme', isDark ? 'dark' : 'light');
-    themeToggle.setAttribute('aria-pressed', String(isDark));
-    themeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
-  }
-
-  const storedTheme = getStoredTheme();
-  if (storedTheme === 'dark' || storedTheme === 'light') {
-    userSetTheme = true;
-    applyTheme(storedTheme === 'dark');
-  } else {
-    applyTheme(prefersDark.matches);
-  }
-
-  themeToggle.addEventListener('click', () => {
-    userSetTheme = true;
-    const isDark = root.getAttribute('data-theme') !== 'dark';
-    applyTheme(isDark);
-    storeTheme(isDark ? 'dark' : 'light');
-  });
-  prefersDark.addEventListener('change', (e) => {
-    if (!userSetTheme) applyTheme(e.matches);
-  });
-
-  // Case study expand/collapse
-  const caseToggle = document.getElementById('caseToggle');
-  const caseStudy = document.getElementById('caseStudy');
-  function setCaseOpen(open){
-    caseToggle.setAttribute('aria-expanded', String(open));
-    caseStudy.hidden = !open;
-    caseToggle.querySelector('span').textContent = open ? 'Hide the case study' : 'Read the full case study';
-  }
-  caseToggle.addEventListener('click', () => {
-    setCaseOpen(caseToggle.getAttribute('aria-expanded') !== 'true');
-  });
-
-  // Hero button scrolls to the pipeline and opens the case study directly
-  const heroCaseLink = document.getElementById('heroCaseLink');
-  heroCaseLink.addEventListener('click', (e) => {
+  const form = document.getElementById('contact-form');
+  const status = form.querySelector('[role=status]');
+  form.addEventListener('submit', async e => {
     e.preventDefault();
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    document.getElementById('pipeline').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
-    setCaseOpen(true);
+    if (!form.getAttribute('action')) {
+      status.textContent = 'This form isn’t connected yet. Please message me on LinkedIn.';
+      return;
+    }
+    const button = form.querySelector('button');
+    button.disabled = true;
+    status.textContent = 'Sending…';
+    try {
+      const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      form.reset();
+      status.textContent = 'Message sent. Thank you!';
+    } catch {
+      status.textContent = 'Your message didn’t send. Please try again, or message me on LinkedIn.';
+    }
+    button.disabled = false;
   });
-
-  // Mobile nav toggle
-  const navToggle = document.getElementById('navToggle');
-  const navLinks = document.getElementById('navLinks');
-  navToggle.addEventListener('click', () => {
-    const open = navLinks.classList.toggle('open');
-    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    navToggle.setAttribute('aria-expanded', 'false');
-  }));
-
-  // Scroll reveal
-  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const revealEls = document.querySelectorAll('.reveal');
-  if (prefersReduced || !('IntersectionObserver' in window)) {
-    revealEls.forEach(el => el.classList.add('is-visible'));
-  } else {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    revealEls.forEach(el => io.observe(el));
-  }
+}
 </script>
-
 </body>
 </html>
