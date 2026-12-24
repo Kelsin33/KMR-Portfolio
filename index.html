@@ -91,6 +91,11 @@ nav a:hover,nav a[aria-current]{text-decoration:underline}
     <ol class="line"><li>Selection &amp; Vetting</li><li>Contract Signed</li><li>Technical Onboarding</li><li class=live>Live Data Access</li><li>Renewal &amp; Growth</li></ol>
   </a>
   <h2>Creative technology</h2>
+  <a class="w1" href="#phonics-bridge">
+    <div class="pic" style="aspect-ratio:2.1"><img src="phonics-bridge.jpg" width="1600" height="762" alt="Letter tiles turning the word cap into cape, above the lesson plan screen of the Phonics Bridge app"></div>
+    <h3>Phonics Bridge</h3>
+    <p>A phonics app I designed for one of my students and built with AI</p>
+  </a>
   <a class="w1" href="#field-guide">
     <div class="pic"><img src="field-guide.jpg" width="2000" height="1125" alt="Two women standing on a Harlem sidewalk beneath the sign for Mother African Methodist Episcopal Zion Church"></div>
     <h3>The Field Guide to the Black Experience</h3>
@@ -183,6 +188,90 @@ audio{display:block;width:100%}
       <h3>Retention</h3>
       <p>I ran structured interviews with key partners each renewal cycle and turned their feedback into concrete changes.</p>
     </div>
+  </div>
+</article>
+
+<style>
+@media(max-width:900px){#phonics-bridge .hero{height:auto;min-height:0}}
+.grid{border-collapse:collapse;width:100%;margin:0 0 1.6em;font-size:16px;line-height:1.5}
+.grid th,.grid td{text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid #ddd}
+.grid th{color:var(--soft);font-weight:400}
+.case ol.dots{margin:0 0 1.6em;padding-left:1.3em;max-width:66ch}
+.case .dots li{margin-bottom:.4em}
+.try{display:inline-block;padding:14px 28px;background:var(--green);color:#fff;font-weight:700;text-decoration:none}
+.try:hover{text-decoration:underline}
+.case .note{font-size:15px;color:var(--soft)}
+@media(max-width:560px){.grid.stack tr{display:block;padding:12px 0;border-bottom:1px solid #ddd}.grid.stack thead{display:none}.grid.stack td{display:block;border:0;padding:2px 0}.grid.stack td:first-child{font-weight:700}.grid.stack td:nth-child(2)::before{content:"Asked for: "}.grid.stack td:nth-child(3)::before{content:"Changed: "}}
+</style>
+<article data-view id="phonics-bridge">
+  <img class="hero" src="phonics-bridge.jpg" width="1600" height="762" alt="Letter tiles turning the word cap into cape, above the lesson plan screen of the Phonics Bridge app">
+  <div class="wrap case">
+    <h2>Phonics Bridge</h2>
+    <div>
+      <p class="lead">Phonics Bridge is a web app I directed and built with Claude for one young English learner. It turns short vowel words she knows into the long vowel words she finds hard: <i>cap</i> becomes <i>cape</i>, and <i>ran</i> becomes <i>rain</i>.</p>
+      <p><a class="try" href="phonics-bridge-demo.html">Try the demo</a></p>
+      <h3>The problem</h3>
+      <p>My student is six and learning English. She had finished Oxford Phonics World Book 3 but couldn’t pass its midyear or final test. I teach her for one hour, twice a week.</p>
+      <p>I first asked for a catch-up plan that stayed in Book 3, because I didn’t want to send her back a level. She was still struggling, so I changed direction and asked for a plan that blended Book 2 into Book 3.</p>
+      <h3>How I worked with AI</h3>
+      <p>I set the teaching problem, the limits, and the changes. Claude drafted the lesson sequence and activities and wrote the code. I used the app in lessons and brought back what didn’t work.</p>
+      <h3>Decisions that shaped it</h3>
+      <table class="grid stack">
+        <thead><tr><th>What I noticed or needed</th><th>What I asked for</th><th>What changed</th></tr></thead>
+        <tbody>
+        <tr><td>Staying in Book 3 wasn’t enough</td><td>Blend in Book 2</td><td>Each long vowel follows the short vowel it grows from</td></tr>
+        <tr><td>Printing isn’t always possible</td><td>Worksheets that work without paper</td><td>She answers by tapping the screen</td></tr>
+        <tr><td>Spaced repetition-based learning</td><td>Digital flash cards</td><td>Four decks; missed cards come back a few cards later</td></tr>
+        <tr><td>Make learning fun and increase motivation</td><td>Working versions of the games</td><td>Nine games using words from any lesson</td></tr>
+        <tr><td>The voice sounded robotic, and she had trouble understanding it</td><td>A clear voice for a young child</td><td>A page for comparing voices and slowing the speech</td></tr>
+        </tbody>
+      </table>
+      <p>The voice change came from watching her use it. The words were correct, but she couldn’t understand them, so the listening practice wasn’t doing its job.</p>
+      <p>I also asked Claude to review the app after the first lessons. Two of its suggestions became changes:</p>
+      <ul class="dots">
+        <li><b>Missed words:</b> the app saved only a total score. It now lists the words she gets wrong on her first try, grouped by spelling, so I know what to teach again.</li>
+        <li><b>Sounds, not letters:</b> the Robot Talk game split <i>rain</i> into r-a-i-n. It now shows r-ai-n, because <i>ai</i> makes one sound.</li>
+      </ul>
+      <h3>Results so far</h3>
+      <p>Lessons began on December 17, 2026, so it is too early to say whether her reading has improved. I’m tracking these measures:</p>
+      <table class="grid">
+        <thead><tr><th>Measure</th><th>Start</th><th>Later</th></tr></thead>
+        <tbody>
+        <tr><td>Short vowel check</td><td>6 of 15</td><td>8 of 15</td></tr>
+        <tr><td>Practice test A</td><td colspan="2">Planned for January 20</td></tr>
+        <tr><td>Practice test B</td><td colspan="2">Planned for February 24</td></tr>
+        </tbody>
+      </table>
+      <p>This is one student with one teacher. Her scores can show whether she is progressing, but they can’t prove that the app caused it.</p>
+      <h3>What I’d improve next</h3>
+      <ol class="dots">
+        <li><b>Use missed words in the next lesson.</b> They could become a flash card deck automatically.</li>
+        <li><b>Test it with another learner.</b> That would show which parts help more than one child.</li>
+      </ol>
+      <h3>What I learned</h3>
+      <p>I was surprised at how well the AI executed my ideas just based on the criteria and videos I gave it. It was able to quickly create a usable prototype that served a purpose with minimal tweaking. I learned how to fine-tune my prompts to get the results I wanted, and what questions to ask to refine it.</p>
+      <a class="back" href="#work">Back to all work</a>
+    </div>
+    <div>
+      <h3>Role</h3>
+      <p>Teacher and designer</p>
+      <h3>Built with</h3>
+      <p>Claude</p>
+      <h3>Started</h3>
+      <p>December 2026</p>
+      <h3>What it does</h3>
+      <ul class="dots">
+        <li><b>Plan:</b> 20 one-hour lessons that pair each short vowel with the long vowels built from it.</li>
+        <li><b>Practice:</b> 20 on-screen worksheets, four kinds of flash cards, and nine games.</li>
+        <li><b>Listening:</b> words and sentences spoken aloud, in a voice and at a speed I choose.</li>
+        <li><b>Checking:</b> a short vowel check, two practice tests, and a progress page.</li>
+      </ul>
+    </div>
+    <div class="wide shots">
+      <figure><img src="phonics-bridge-game.jpg" width="1600" height="941" alt="The Robot Talk game showing the word rain as three tiles, r, ai and n, with three pictures to choose from" loading="lazy"><figcaption>Robot Talk keeps <i>ai</i> together as one sound</figcaption></figure>
+      <figure><img src="phonics-bridge-progress.jpg" width="1600" height="941" alt="The progress page listing words to teach again, grouped by spelling" loading="lazy"><figcaption>Missed words grouped by spelling (sample data)</figcaption></figure>
+    </div>
+    <p class="wide note">This is an independent teaching project. It is not affiliated with or endorsed by Oxford University Press. The lesson videos link to a YouTube channel I don’t own. No student name or photo is included, and the demo uses made-up scores and notes.</p>
   </div>
 </article>
 
